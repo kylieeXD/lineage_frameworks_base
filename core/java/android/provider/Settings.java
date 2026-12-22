@@ -7416,6 +7416,38 @@ public final class Settings {
          * @hide
          */
         public static final String SECURE_LOCKSCREEN_QS_DISABLED = "secure_lockscreen_qs_disabled";
+
+        /**
+         * Controls when the volume slider is shown in Quick Settings.
+         *
+         * 0 indicates never shown, 1 indicates shown when Quick Settings is expanded and 2
+         * indicates shown always. A non existent value should be treated as 1.
+         *
+         * @hide
+         */
+        @Readable
+        public static final String QS_SHOW_VOLUME_SLIDER = "qs_show_volume_slider";
+
+        /**
+         * Position of the volume slider in Quick Settings.
+         *
+         * 0 indicates top and 1 indicates bottom. A non existent value should be treated as 0.
+         *
+         * @hide
+         */
+        @Readable
+        public static final String QS_VOLUME_SLIDER_POSITION = "qs_volume_slider_position";
+
+        /**
+         * Whether the ringer mode button is shown next to the volume slider in Quick Settings.
+         *
+         * 0 indicates hidden and 1 indicates shown. A non existent value should be treated as
+         * shown.
+         *
+         * @hide
+         */
+        @Readable
+        public static final String QS_SHOW_RINGER_MODE = "qs_show_ringer_mode";
     }
 
     /**
@@ -12762,38 +12794,6 @@ public final class Settings {
          */
         @Readable(maxTargetSdk = VERSION_CODES.TIRAMISU)
         public static final String QS_TILES = "sysui_qs_tiles";
-
-        /**
-         * Controls when the volume slider is shown in Quick Settings.
-         *
-         * 0 indicates never shown, 1 indicates shown when Quick Settings is expanded and 2
-         * indicates shown always. A non existent value should be treated as 1.
-         *
-         * @hide
-         */
-        @Readable
-        public static final String QS_SHOW_VOLUME_SLIDER = "qs_show_volume_slider";
-
-        /**
-         * Position of the volume slider in Quick Settings.
-         *
-         * 0 indicates top and 1 indicates bottom. A non existent value should be treated as 0.
-         *
-         * @hide
-         */
-        @Readable
-        public static final String QS_VOLUME_SLIDER_POSITION = "qs_volume_slider_position";
-
-        /**
-         * Whether the ringer mode button is shown next to the volume slider in Quick Settings.
-         *
-         * 0 indicates hidden and 1 indicates shown. A non existent value should be treated as
-         * shown.
-         *
-         * @hide
-         */
-        @Readable
-        public static final String QS_SHOW_RINGER_MODE = "qs_show_ringer_mode";
 
         /**
          * Whether this user has enabled Quick controls.
