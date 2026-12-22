@@ -11987,15 +11987,6 @@ public final class Settings {
                 "double_tap_power_button_gesture";
 
         /**
-         * Whether to disable Quick Settings tiles on a secure lock screen.
-         * 0 = enabled (default), 1 = disabled on secure lock screen.
-         * @hide
-         */
-        @Readable
-        public static final String SECURE_LOCKSCREEN_QS_DISABLED =
-                "secure_lockscreen_qs_disabled";
-
-        /**
          * Whether Pocket Mode (accidental touch prevention on lock screen) is enabled.
          * 0 = disabled (default), 1 = enabled.
          * @hide

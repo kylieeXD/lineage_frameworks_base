@@ -122,7 +122,6 @@ public class SecureSettings {
         Settings.Secure.CAMERA_DOUBLE_TWIST_TO_FLIP_ENABLED,
         Settings.Secure.DOUBLE_TAP_POWER_BUTTON_GESTURE_ENABLED,
         Settings.Secure.DOUBLE_TAP_POWER_BUTTON_GESTURE,
-        Settings.Secure.SECURE_LOCKSCREEN_QS_DISABLED,
         Settings.Secure.POCKET_MODE_ENABLED,
         Settings.Secure.CAMERA_DOUBLE_TAP_POWER_GESTURE_DISABLED,
         Settings.Secure.SYSTEM_NAVIGATION_KEYS_ENABLED,
